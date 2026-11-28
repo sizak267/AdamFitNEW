@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "AdamFit",
+    "slug": "adamfit",
+    "version": "1.0.0",
+    "scheme": "adamfit",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": { "package": "com.adamfit.app" },
+    "plugins": ["expo-router"]
+  }
+}
